@@ -29,8 +29,8 @@ Users should be able to:
 
 ### Links
 
--   Solution URL: [on Github](https://your-solution-url.com)
--   Live Site URL: [via Github pages](https://your-live-site-url.com)
+-   Solution URL: [on GitHub](https://github.com/r-yadav01/fm-nft-preview-card-component)
+-   Live Site URL: [via GitHub pages](https://r-yadav01.github.io/fm-nft-preview-card-component/)
 
 ## My process
 
